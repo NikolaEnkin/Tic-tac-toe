@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 40px;
+  background-color: white;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #365799;
+}
+
+.board-row {
+  display: flex;
+}
+
+
+.square{
+  font-weight: 900;
+  background-color: white;
+  border: 1.5px solid black;
+  text-align: center;
+  font-size: 2rem;
+  width: 70px;
+  height: 70px;
+  background-color: rgb(240, 240, 84);
+
+}
+
+.game {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  width: max-content;
+  margin: 0;
+  padding: 1rem;
+  border-radius: 1px solid black;
+}
+
+.game-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+  color: rgb(240, 240, 84);
+}
+
+
+.game-li {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.status {
+  font-size: 1.25rem;
+  color: rgb(240, 240, 84);
+}
+
+.description {
+  padding: 0.15rem 0.25rem;
+  background-color: #365799;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: rgb(240, 240, 84);
+  border: 1.5px solid rgb(240, 240, 84);;
+  border-radius: 0.25rem;
+}
